@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CharArchive</string>
+    <string name="library">Pustaka</string>
+    <string name="characters">Karakter</string>
+    <string name="character_count">%d Karakter</string>
+    <string name="view_description">Lihat Deskripsi</string>
+    <string name="view_characters">Lihat Karakter</string>
+    <string name="delete">Hapus</string>
+    <string name="add_section">Tambah section baru</string>
+    <string name="add_character">Tambah karakter baru</string>
+    <string name="first_section">Tambahkan section pertamamu!</string>
+    <string name="first_character">Tambahkan karakter pertamamu di sini!</string>
+    <string name="no_result">Tidak ditemukan</string>
+    <string name="search">Cari</string>
+    <string name="search_hint">Cari nama…</string>
+    <string name="back">Kembali</string>
+    <string name="description">Deskripsi</string>
+    <string name="name">Nama</string>
+    <string name="title">Judul</string>
+    <string name="save">Simpan</string>
+    <string name="name_required">Nama tidak boleh kosong</string>
+    <string name="add_picture">Tambah gambar, maksimal 5</string>
+    <string name="too_big">Gambar gagal ditambahkan (maks. 5 MB)</string>
+    <string name="sure">Kamu yakin?</string>
+    <string name="warn_section">Section ini dan semua karakternya akan dihapus permanen.</string>
+    <string name="warn_character">Karakter ini akan dihapus permanen.</string>
+    <string name="warn_picture">Gambar ini akan dihapus.</string>
+    <string name="discard">Buang perubahan?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="settings">Pengaturan</string>
+    <string name="appearance">Tampilan</string>
+    <string name="light_mode">Mode Terang</string>
+    <string name="dark_mode">Mode Gelap</string>
+    <string name="language">Bahasa</string>
+    <string name="language_name">Indonesia</string>
+    <string name="saved">Tersimpan di galeri</string>
+    <string name="save_failed">Gagal menyimpan gambar</string>
+    <string name="close">Tutup</string>
+    <string name="previous">Sebelumnya</string>
+    <string name="next">Berikutnya</string>
+</resources>
